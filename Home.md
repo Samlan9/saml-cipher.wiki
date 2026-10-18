@@ -1,10 +1,10 @@
-Welcome to the saml-cipher wiki!
+# Welcome to the saml-cipher wiki!
 
 ---
 
 在找到對應的`.py`後，如何運行？
 
-1.確保你有安裝了python(>=3.11)<br>
+### 1.確保你有安裝了python(>=3.11)<br>
 安裝教程：  
 <div style="background-color: #0f1011; padding: 16px; border: 1px solid #22252a; border-radius: 6px; font-family: sans-serif; color: #f0f6fc; max-width: 800px;">
     <details>
@@ -12,7 +12,7 @@ Welcome to the saml-cipher wiki!
             Windows
         </summary>
         <div style="background-color: #090a0b; border: 1px solid #2c313a; border-radius: 6px; padding: 12px; margin-top: 12px; font-family: monospace; color: #e6edf3; font-size: 14px;">
-            前往<a href="https://www.python.org/downloads/">python官網</a>下載最新x64安裝包(例如：`Windows installer (64-bit)`)，之後對它點2下啟動它，然後再選`預設安裝`最為方便。
+            前往<a href="https://www.python.org/downloads/">python官網</a>下載最新x64安裝包(<code>Windows installer (64-bit)</code>)，之後對它點2下啟動它，然後再選`預設安裝`最為方便。
         </div>
     </details>
 </div>
@@ -29,7 +29,10 @@ Welcome to the saml-cipher wiki!
 
 ---
 
-2.在終端機/Powershell執行 `pip install -r requirements.txt`
+### 2.下載<a href="https://github.com/Samlan9/saml-cipher/blob/main/requirements.txt">requirements.txt</a>並在終端機/Powershell執行 <br>
+##### 2-1.Windows:`cd %USERPROFILE%/Downloads` <br>
+##### 2-2.Linux:`cd ~/Downloads`<br>
+##### 不論個版本，最終都必須運行：`pip install -r requirements.txt`<br>
 
 <div style="background-color: #0f1011; padding: 16px; border: 1px solid #22252a; border-radius: 6px; font-family: sans-serif; color: #f0f6fc; max-width: 800px;">
     <details>
@@ -38,19 +41,19 @@ Welcome to the saml-cipher wiki!
         </summary>
         <div style="background-color: #090a0b; border: 1px solid #2c313a; border-radius: 6px; padding: 12px; margin-top: 12px; font-family: monospace; color: #e6edf3; font-size: 14px;">
             這是因為在debian類似的linux distro系統需要python，為了避免衝突，故設定此限制。
-            解決方式很簡單，只須把命另調整為<code>pip install -r requirements.txt --break-system-packages</code>即可。
+            解決方式很簡單，只須把指令調整為<code>pip install -r requirements.txt --break-system-packages</code>即可。
         </div>
     </details>
 </div>
 
 ---
 
-3.用你喜歡的方式執行它，例如：`python encrypt.py`  
+### 3.用你喜歡的方式執行它，例如：`python encrypt.py`  
 
 ---
 
-4.它就會提示你要輸入金鑰，如果沒有的話，就按Enter來建立一個  
+### 4.它就會提示你要輸入金鑰，如果沒有的話，就按Enter來建立一個  
 
 ---
 
-5.遵照顯示步驟運行。  
+### 5.遵照顯示步驟運行。  
