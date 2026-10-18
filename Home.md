@@ -4,8 +4,8 @@ Welcome to the saml-cipher wiki!
 
 在找到對應的`.py`後，如何運行？
 
-1.確保你有安裝了python(>=3.11)
-安裝教程：
+1.確保你有安裝了python(>=3.11)<br>
+安裝教程：  
 <div style="background-color: #0f1011; padding: 16px; border: 1px solid #22252a; border-radius: 6px; font-family: sans-serif; color: #f0f6fc; max-width: 800px;">
     <details>
         <summary style="font-weight: bold; cursor: pointer; user-select: none;">
@@ -27,6 +27,8 @@ Welcome to the saml-cipher wiki!
     </details>
 </div>
 
+---
+
 2.在終端機/Powershell執行 `pip install -r requirements.txt`
 
 <div style="background-color: #0f1011; padding: 16px; border: 1px solid #22252a; border-radius: 6px; font-family: sans-serif; color: #f0f6fc; max-width: 800px;">
@@ -41,6 +43,14 @@ Welcome to the saml-cipher wiki!
     </details>
 </div>
 
-3.用你喜歡的方式執行它，例如：`python encrypt.py`
-4.它就會提示你要輸入金鑰，如果沒有的話，就按Enter來建立一個
-5.遵照顯示步驟運行。
+---
+
+3.用你喜歡的方式執行它，例如：`python encrypt.py`  
+
+---
+
+4.它就會提示你要輸入金鑰，如果沒有的話，就按Enter來建立一個  
+
+---
+
+5.遵照顯示步驟運行。  
