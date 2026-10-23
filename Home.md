@@ -30,8 +30,8 @@
 ---
 
 ### 2.下載<a href="https://github.com/Samlan9/saml-cipher/blob/main/requirements.txt">requirements.txt</a>並在終端機/Powershell執行 <br>
-##### 2-1.Windows:`cd %USERPROFILE%/Downloads` <br>
-##### 2-2.Linux:`cd ~/Downloads`<br>
+##### 2-1.Windows執行`cd %USERPROFILE%/Downloads` <br>
+##### 2-2.Linux執行`cd ~/Downloads`<br>
 ##### 不論個版本，最終都必須運行：`pip install -r requirements.txt`<br>
 
 <div style="background-color: #0f1011; padding: 16px; border: 1px solid #22252a; border-radius: 6px; font-family: sans-serif; color: #f0f6fc; max-width: 800px;">
@@ -48,7 +48,7 @@
 
 ---
 
-### 3.用你喜歡的方式執行它，例如：`python encrypt.py`  或直接對`.py`檔案點2下。
+### 3.下載你要的pyt用你喜歡的方式執行它，例如：`python encrypt.py`  或直接對`.py`檔案點2下。
 
 ---
 
