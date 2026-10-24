@@ -54,7 +54,7 @@
 
 ### 4.它就會提示你要輸入金鑰，如果沒有的話，就按Enter來建立一個然後遵照顯示步驟運行。  
 範例：
-<img width="1419" height="190" alt="image" src="https://github.com/user-attachments/assets/62862e3a-ad88-40a5-824b-acedab80e58d" />
+<img width="1419" height="187" alt="image" src="https://github.com/user-attachments/assets/09a9ccf1-f58b-468b-a36e-37fb9bf2e3b2" />
 
 ---
 
