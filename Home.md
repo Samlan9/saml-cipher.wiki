@@ -61,3 +61,4 @@
 ---
 
 ### [名詞解釋](https://github.com/Samlan9/saml-cipher/wiki/%E5%90%8D%E8%A9%9E%E8%A7%A3%E9%87%8B)
+### [附錄](https://github.com/Samlan9/saml-cipher/wiki/%E9%99%84%E9%8C%84)
